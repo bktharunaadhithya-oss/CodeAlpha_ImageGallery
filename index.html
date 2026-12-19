@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Image Gallery – Tharun</title>
+  <meta name="description"
+    content="A responsive image gallery with category filters, a lightbox, keyboard and swipe navigation, and a slideshow.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Figtree:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Image Gallery</h1>
+    <p id="count" aria-live="polite"></p>
+    <div id="filters" role="group" aria-label="Filter by category"></div>
+  </header>
+  <main>
+    <div id="grid"></div>
+  </main>
+
+  <div id="lb" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lbtn close" id="lbclose" aria-label="Close">✕</button>
+    <button class="lbtn prev" id="lbprev" aria-label="Previous image">‹</button>
+    <div class="stage" id="stage"><img id="lbimg" alt=""></div>
+    <button class="lbtn next" id="lbnext" aria-label="Next image">›</button>
+    <div class="lbbar">
+      <div><b id="lbtitle"></b><span id="lbcat"></span></div>
+      <div class="lbright"><span id="lbcount"></span><button class="pill" id="lbplay" aria-pressed="false">▶
+          Slideshow</button></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
