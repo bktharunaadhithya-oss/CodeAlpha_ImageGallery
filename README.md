@@ -2,8 +2,7 @@
 
 A responsive image gallery built with HTML, CSS and JavaScript for the CodeAlpha Frontend Development internship (Task 1).
 
-**Live site:** https://bktharunaadhithya-oss.github.io/CodeAlpha_ImageGallery/
-
+**Live site:** [https://bktharunaadhithya-oss.github.io/CodeAlpha_ImageGallery/](https://bktharunaadhithya-oss.github.io/CodeAlpha_ImageGallery/)
 ## Features
 
 - Responsive grid layout that adapts from phones to wide screens
